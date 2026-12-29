@@ -141,4 +141,18 @@ mitigation: The acoustic test is the first increment; its result decides about t
 :::
 ```
 
+## Progress hangs on the address and the name
+
+The browser keeps progress and own songs under the address of the app and the name `APP` in `src/core/progress`. A new domain or
+a new name starts empty, and with a new name even saved files are refused.
+
+```arc42
+:::risk
+id: risk-progress-address
+title: A new address or storage name loses progress
+severity: medium
+mitigation: Keep both. If the address must change, ask learners to save their progress as a file first; if the name must change, build a migration.
+:::
+```
+
 <!-- app: end -->
