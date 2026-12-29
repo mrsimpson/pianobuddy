@@ -190,11 +190,8 @@ const isSong = (value: unknown): boolean =>
 const isAids = (value: unknown): boolean =>
   isRecord(value) && Object.keys(DEFAULT_AIDS).every((name) => typeof value[name] === "boolean");
 
-/**
- * The app's id in the catalog: the owner of its files and the prefix of its storage. It stays "piano", the first name of
- * the repo, so that nobody loses progress.
- */
-export const APP = "piano";
+/** The app's id: the owner of its files and the prefix of its storage. Changing it loses everybody's progress. */
+export const APP = "pianobuddy";
 
 /** The text of a file that `readFile` accepts. `exported` is the day as YYYY-MM-DD. */
 export const writeFile = (progress: Progress, exported: string): string => pack(APP, progress, exported);

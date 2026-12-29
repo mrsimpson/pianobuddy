@@ -518,4 +518,37 @@ addresses: qg-privacy
 :::
 ```
 
+## The consumer defines the interface
+
+A block that needs a capability defines the interface for it. An adapter fulfils it, and the parent of the adapters creates the one to use.
+Hearing, sound, notation and storage therefore change without touching practice or score. A new instrument or file format is one more
+adapter. The price: an interface can look small beside what its adapter can do.
+
+```arc42
+:::decision
+id: dec-consumer-interfaces
+title: Consumer defines, adapter fulfils, parent creates
+status: accepted
+date: 2026-12-28
+addresses: qg-understandable
+:::
+```
+
+## Progress keeps observations, not verdicts
+
+The app stores per bar and hand what happened on which day, never "learned". It calculates the verdict when it needs one. So the rules
+in `src/data/learning-rules.json` can change later, and learned things can come up for review. The price: more data per bar, which
+[the format](../content-format.md) keeps small by holding three days only. A file carries the same observations to another device
+or address.
+
+```arc42
+:::decision
+id: dec-observations
+title: Progress keeps dated observations, not verdicts
+status: accepted
+date: 2026-12-28
+addresses: qg-privacy, risk-progress-address
+:::
+```
+
 <!-- app: end -->

@@ -42,7 +42,7 @@ test("refuses broken files, files of other apps and of newer versions", () => {
   for (const text of ["", "null", "[]", good.replace('"v":1', '"v":9'), good.replace("[10,", '["x",')]) {
     expect(readFile(text)).toBe("broken");
   }
-  expect(readFile(good.replace('"app":"piano"', '"app":"other"'))).toBe("foreign");
+  expect(readFile(good.replace('"app":"pianobuddy"', '"app":"other"'))).toBe("foreign");
   expect(readFile(good.replace('"formatVersion":1', '"formatVersion":2'))).toBe("newer");
 });
 

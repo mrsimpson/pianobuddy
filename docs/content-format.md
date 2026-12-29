@@ -164,7 +164,7 @@ so the app says "hier hast du gezögert", not "falsch".
 Export writes one file, import reads it. The envelope knows nothing about pianos, so any app can use it:
 
 ```json
-{ "format": "lernapps-progress", "formatVersion": 1, "app": "piano", "exported": "2026-12-28", "data": { "v": 1 } }
+{ "format": "lernapps-progress", "formatVersion": 1, "app": "pianobuddy", "exported": "2026-12-28", "data": { "v": 1 } }
 ```
 
 - Import checks app and version first, shows what the file holds, and asks before it changes anything.
