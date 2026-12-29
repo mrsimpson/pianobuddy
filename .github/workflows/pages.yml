@@ -1,0 +1,66 @@
+name: Pages
+
+# Checks the app and publishes it. The job `app` runs the app check of lernapps/tooling: `lernapps check`, the same
+# command the git hooks ran (format, lint, type check, unit tests, build, the checks of the built app, the end-to-end
+# tests), and keeps its validation report as the artifact "validation-report". On main, the job `deploy` publishes
+# the bundle it checked with the app publish action: to the gh-pages branch, which GitHub Pages serves from its root
+# (Settings → Pages → Deploy from a branch → gh-pages, / (root)). It checks that setting, waits until the app's
+# address serves the new bundle, and prints the address; on a failure, its message says what to do. On a pull request
+# from this repo, the job `preview` publishes the bundle the job `app` checked as a preview, with the app preview
+# action: at <the app's address>pr-preview/pr-<number>/, not indexed by search engines, updated on every push and
+# removed when the pull request is closed or merged; one comment on the pull request, in German for the creator,
+# links it. A pull request from a fork gets no preview: its token may not write. The actions first ask what the change
+# can affect (lernapps changes): a change of only the plan (.vibe/) or only docs (docs/**/*.md) checks, publishes and
+# previews nothing, and the jobs succeed with a notice. So the workflow runs on every push and pull request, with no
+# paths filter: a check skipped by a paths filter stays "Pending" and blocks a pull request that requires it. GitHub
+# may start no run for a push that creates main from commits it already has (the first publish): then start it by
+# hand, Actions → Pages → Run workflow on main (gh workflow run Pages --ref main), as the plan says; a run started by
+# hand checks and publishes everything. A push to main whose commit has the same tree as the pull request that the job
+# `app` checked already (the pull request was up to date with main when it was merged) takes that run's bundle and
+# report instead of checking again.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, synchronize, reopened, closed] # closed: removes the preview
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  app:
+    if: github.event.action != 'closed'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read # on main: find the run of the pull request that checked the same tree, and take its result
+    steps:
+      - uses: lernapps/tooling/actions/app-check@v0.28.0
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: app
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: lernapps/tooling/actions/app-publish@v0.28.0
+  preview:
+    # a pull request from this repo only; on closing, it removes the preview without a check
+    if: >-
+      always() && github.event_name == 'pull_request' &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      (github.event.action == 'closed' || needs.app.result == 'success')
+    needs: app
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      pages: read # the app's address, for the comment
+    steps:
+      - uses: lernapps/tooling/actions/app-preview@v0.28.0

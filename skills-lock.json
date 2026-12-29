@@ -1,0 +1,103 @@
+{
+  "skills": {
+    "lernapps-app": {
+      "computedHash": "e5ec3f42415c90c7fc7a07cb54d6679b45f5722bc55fc39c2f48e95db43c6e37",
+      "skillPath": "dist/skills/lernapps-app/SKILL.md",
+      "source": "@lernapps/tooling",
+      "sourceType": "node_modules",
+      "version": "0.28.0"
+    },
+    "lernapps-audio": {
+      "computedHash": "119cb910f1a9dcc14a8b676210d196b4a96a21c1c9e8b0d338d84d6406237cee",
+      "skillPath": "dist/skills/lernapps-audio/SKILL.md",
+      "source": "@lernapps/tooling",
+      "sourceType": "node_modules",
+      "version": "0.28.0"
+    },
+    "lernapps-cli": {
+      "computedHash": "e9ba4353934372a26672e7d64f023ad6feeed7cb32b0b4276f77e1ac17028d71",
+      "skillPath": "dist/skills/lernapps-cli/SKILL.md",
+      "source": "@lernapps/tooling",
+      "sourceType": "node_modules",
+      "version": "0.28.0"
+    },
+    "lernapps-commit": {
+      "computedHash": "e11755ba51a1c99cd70a31aa29ab556a33700c2009d52bcf0a10559a1b5360b1",
+      "skillPath": "dist/skills/lernapps-commit/SKILL.md",
+      "source": "@lernapps/tooling",
+      "sourceType": "node_modules",
+      "version": "0.28.0"
+    },
+    "lernapps-content-growth": {
+      "computedHash": "7f2609344e9c002121eecbfa1e4934c588c0adc4b751ce477f6f50af9656b6d7",
+      "skillPath": "dist/skills/lernapps-content-growth/SKILL.md",
+      "source": "@lernapps/tooling",
+      "sourceType": "node_modules",
+      "version": "0.28.0"
+    },
+    "lernapps-content-questions": {
+      "computedHash": "1d15c227e3a32b60803e496fa3c79883a4c6fe28a6ef33a3d8ec0f4c60258321",
+      "skillPath": "dist/skills/lernapps-content-questions/SKILL.md",
+      "source": "@lernapps/tooling",
+      "sourceType": "node_modules",
+      "version": "0.28.0"
+    },
+    "lernapps-content-research": {
+      "computedHash": "d3463df5621be60817b67d5f9274a988e5f14b84837e234c4058f398513b5ede",
+      "skillPath": "dist/skills/lernapps-content-research/SKILL.md",
+      "source": "@lernapps/tooling",
+      "sourceType": "node_modules",
+      "version": "0.28.0"
+    },
+    "lernapps-exercise-patterns": {
+      "computedHash": "676add687d75878f52af819e7c7b6d91c4f0997370adfdb9c4e0b954063383e7",
+      "skillPath": "dist/skills/lernapps-exercise-patterns/SKILL.md",
+      "source": "@lernapps/tooling",
+      "sourceType": "node_modules",
+      "version": "0.28.0"
+    },
+    "lernapps-github": {
+      "computedHash": "1d2fa747c6c2574b5dcad463cd6c6f4f701b1df2632d589ea8eb9ff0da5c9b51",
+      "skillPath": "dist/skills/lernapps-github/SKILL.md",
+      "source": "@lernapps/tooling",
+      "sourceType": "node_modules",
+      "version": "0.28.0"
+    },
+    "lernapps-interactive": {
+      "computedHash": "39e93a19cdd955b90f54e68555e2cb05842ecf11a9e61cc9f0f3c227b9258f2f",
+      "skillPath": "dist/skills/lernapps-interactive/SKILL.md",
+      "source": "@lernapps/tooling",
+      "sourceType": "node_modules",
+      "version": "0.28.0"
+    },
+    "lernapps-interactive-design": {
+      "computedHash": "f998ad19e45a2312240c321e2ac7a02dc4cbc76f03e6d42af0d2d79bf4376e8b",
+      "skillPath": "dist/skills/lernapps-interactive-design/SKILL.md",
+      "source": "@lernapps/tooling",
+      "sourceType": "node_modules",
+      "version": "0.28.0"
+    },
+    "lernapps-learner-check": {
+      "computedHash": "8a6af6dd5c341f1cf512627d4b94e7f4bc6185a850d683bcdb8f1801433e2cbe",
+      "skillPath": "dist/skills/lernapps-learner-check/SKILL.md",
+      "source": "@lernapps/tooling",
+      "sourceType": "node_modules",
+      "version": "0.28.0"
+    },
+    "lernapps-listing": {
+      "computedHash": "dff1a230a5abe0f03b5d7c310231dcfd29a0181ab7b2afdf3b27335a04a6b577",
+      "skillPath": "dist/skills/lernapps-listing/SKILL.md",
+      "source": "@lernapps/tooling",
+      "sourceType": "node_modules",
+      "version": "0.28.0"
+    },
+    "lernapps-map-assignment": {
+      "computedHash": "47f6732d2e8b3b5964ba597f9b06ce894017fd29a5cacfe7da1ebe4062a389e3",
+      "skillPath": "dist/skills/lernapps-map-assignment/SKILL.md",
+      "source": "@lernapps/tooling",
+      "sourceType": "node_modules",
+      "version": "0.28.0"
+    }
+  },
+  "version": 2
+}

@@ -1,0 +1,10 @@
+{
+  "stumbleFactor": 2,
+  "stumbleLeastPauses": 3,
+  "cleanRounds": 2,
+  "settledDays": 2,
+  "keptDays": 3,
+  "dueFactor": 2,
+  "dueLeastDays": 2,
+  "dueMostDays": 60
+}

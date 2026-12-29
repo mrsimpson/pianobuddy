@@ -1,0 +1,18 @@
+X:1
+T:Präludium in C
+C:Johann Sebastian Bach
+M:4/4
+L:1/16
+Q:1/4=60
+K:C
+%%score {R L}
+V:R clef=treble
+V:L clef=bass
+[V:R] z2 !1!G!2!c!5!e!1!G!2!c!5!e z2 !1!G!2!c!5!e!1!G!2!c!5!e | z2 !1!A!2!d!5!f!1!A!2!d!5!f z2 !1!A!2!d!5!f!1!A!2!d!5!f | z2 !1!G!2!d!5!f!1!G!2!d!5!f z2 !1!G!2!d!5!f!1!G!2!d!5!f | z2 !1!G!2!c!5!e!1!G!2!c!5!e z2 !1!G!2!c!5!e!1!G!2!c!5!e |
+[V:L] !5!C!2!E2 z z4 !5!C!2!E2 z z4 | !5!C!2!D2 z z4 !5!C!2!D2 z z4 | !5!B,!2!D2 z z4 !5!B,!2!D2 z z4 | !5!C!2!E2 z z4 !5!C!2!E2 z z4 |
+[V:R] z2 !1!A!2!e!5!a!1!A!2!e!5!a z2 !1!A!2!e!5!a!1!A!2!e!5!a | z2 !1!^F!2!A!5!d!1!^F!2!A!5!d z2 !1!^F!2!A!5!d!1!^F!2!A!5!d | z2 !1!G!2!d!5!g!1!G!2!d!5!g z2 !1!G!2!d!5!g!1!G!2!d!5!g | z2 !1!E!2!G!5!c!1!E!2!G!5!c z2 !1!E!2!G!5!c!1!E!2!G!5!c |
+[V:L] !5!C!2!E2 z z4 !5!C!2!E2 z z4 | !5!C!2!D2 z z4 !5!C!2!D2 z z4 | !5!B,!2!D2 z z4 !5!B,!2!D2 z z4 | !5!B,!2!C2 z z4 !5!B,!2!C2 z z4 |
+[V:R] z2 !1!E!2!G!5!c!1!E!2!G!5!c z2 !1!E!2!G!5!c!1!E!2!G!5!c | z2 !1!D!2!^F!5!c!1!D!2!^F!5!c z2 !1!D!2!^F!5!c!1!D!2!^F!5!c | z2 !1!D!2!G!5!B!1!D!2!G!5!B z2 !1!D!2!G!5!B!1!D!2!G!5!B | z2 !1!C!2!G!5!c!1!C!2!G!5!c z2 !1!C!2!G!5!c!1!C!2!G!5!c |
+[V:L] !5!A,!2!C2 z z4 !5!A,!2!C2 z z4 | !5!D,!2!A,2 z z4 !5!D,!2!A,2 z z4 | !5!G,!2!B,2 z z4 !5!G,!2!B,2 z z4 | !5!E,!2!G,2 z z4 !5!E,!2!G,2 z z4 |
+[V:R] z2 !1!D!2!F!5!B!1!D!2!F!5!B z2 !1!D!2!F!5!B!1!D!2!F!5!B | [!1!E!3!G!5!c]16 |]
+[V:L] !5!G,!2!B,2 z z4 !5!G,!2!B,2 z z4 | !5!C,16 |]

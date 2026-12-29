@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/interactive/playthrough.v1.schema.json
+# Bar 1 with both hands: a wrong key, then the right ones, a sound the app is unsure about, a long pause.
+route: ode-1
+seed: 1
+steps:
+  - inputs:
+      - { kind: action, name: choose, value: { part: B, from: 1, to: 1 } }
+      - { kind: action, name: begin }
+    state: { phase: playing, index: 0, heard: [] }
+    announce: "Fang an: links C, rechts E"
+  - inputs: [{ kind: action, name: played, value: { key: 62, at: 1000 } }]
+    state: { index: 0, slip: 62 }
+    announce: "Das war D. Gesucht: links C, rechts E"
+  - inputs: [{ kind: action, name: sounded, value: { at: 2000, strengths: [[48, 1], [64, 0.8]] } }]
+    state: { index: 1, slip: null }
+    announce: "Weiter: rechts E"
+  - inputs: [{ kind: action, name: sounded, value: { at: 2500, strengths: [[62, 1]] } }]
+    state: { index: 1, slip: unsure }
+    announce: "Noch nicht gehört: rechts E"
+  - inputs: [{ kind: action, name: sounded, value: { at: 3000, strengths: [[64, 1]] } }]
+    state: { index: 2 }
+    announce: "Weiter: rechts F"
+  - inputs: [{ kind: action, name: played, value: { key: 65, at: 4000 } }]
+    state: { index: 3 }
+    announce: "Weiter: rechts G"
+  - inputs: [{ kind: action, name: played, value: { key: 67, at: 6500 } }]
+    state: { phase: done, result: [{ bar: 1, stumbles: 1, misses: 1, clean: false }] }

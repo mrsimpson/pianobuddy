@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/interactive/playthrough.v1.schema.json
+# A key the app did not hear is skipped, then repeated; after that the test is cancelled.
+route: akustik-test
+seed: 1
+steps:
+  - inputs: [{ kind: action, name: start }, { kind: action, name: silent }, { kind: action, name: skip }]
+    state:
+      {
+        phase: playing,
+        index: 2,
+        results:
+          [
+            {
+              moment: 1,
+              attack: false,
+              confirmed: false,
+              asked: 0,
+              wrong: 0,
+              octavesAsked: 0,
+              octavesWrong: 0,
+              ms: null,
+            },
+          ],
+      }
+    announce: "Drücke: mittleres E"
+  - inputs: [{ kind: action, name: again }]
+    state: { index: 1, results: [] }
+    announce: "Drücke: mittleres C"
+  - inputs: [{ kind: action, name: stop }]
+    state: { phase: intro, index: 0 }

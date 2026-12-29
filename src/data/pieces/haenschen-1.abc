@@ -1,0 +1,18 @@
+X:1
+T:Hänschen klein
+C:Volksweise
+M:4/4
+L:1/4
+Q:1/4=84
+K:C
+%%score {R L}
+V:R clef=treble
+V:L clef=bass
+[V:R] !5!G !3!E E2 | !4!F !2!D D2 | !1!C D E F | G G G2 |
+[V:L] !5!C,4 | !1!G,4 | C,4 | C,4 |
+[V:R] !5!G !3!E E2 | !4!F !2!D D2 | !1!C !3!E !5!G G | !1!C4 |
+[V:L] C,4 | G,4 | C,4 | C,4 |
+[V:R] !2!D D D D | D E F2 | !3!E E E E | E F G2 |
+[V:L] G,4 | G,4 | C,4 | C,4 |
+[V:R] !5!G !3!E E2 | !4!F !2!D D2 | !1!C !3!E !5!G G | !1!C4 |]
+[V:L] C,4 | G,4 | C,4 | C,4 |]
