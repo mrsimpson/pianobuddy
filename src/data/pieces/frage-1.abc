@@ -1,0 +1,14 @@
+X:1
+T:Frage und Antwort
+C:Piano Buddy
+M:4/4
+L:1/4
+Q:1/4=84
+K:C
+%%score {R L}
+V:R clef=treble
+V:L clef=bass
+[V:R] !1!C !3!E !5!G2 | z4 | !4!F !3!E !2!D2 | z4 |
+[V:L] z4 | !1!G, !3!E, !5!C,2 | z4 | !4!D, !2!F, !1!G,2 |
+[V:R] !1!C !3!E !5!G2 | z4 | !4!F !3!E !2!D D | !1!C4 |]
+[V:L] z4 | !1!G, !3!E, !5!C,2 | !1!G,4 | !5!C,4 |]

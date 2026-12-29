@@ -1,0 +1,7 @@
+# The lesson: only what the notes do not say. Checked and imported by `node src/score-import/index.ts`.
+source: "Melodie: Ludwig van Beethoven, 9. Sinfonie, 4. Satz (1824). Satz: Piano Buddy, CC BY 4.0"
+# bars practised as one portion, in the order the app suggests them
+sections: [1-2, 3-4, 1-4, 5-6, 7-8, 5-8, 1-8]
+teaches:
+  de: "In diesem Stück lernst du, eine ganze Melodie mit fünf Fingern zu spielen."
+  en: "In this piece you learn to play a whole tune with five fingers."

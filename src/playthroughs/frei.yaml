@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/interactive/playthrough.v1.schema.json
+# A song with B flat for one hand: a right note, a tap on the last note, and the song begins again.
+route: frei
+seed: 1
+steps:
+  - inputs:
+      - kind: action
+        name: open
+        value: { title: Zwei Töne, composer: "", music: "90 4 4 1 -1 10|.2o.1t,2o..1y," }
+    state: { view: free-play, part: R, index: 0 }
+  - inputs: [{ kind: action, name: played, value: { key: 65, at: 1000 } }]
+    state: { index: 1 }
+    announce: "Weiter: B"
+  - inputs: [{ kind: action, name: played, value: { key: 70, at: 2000 } }]
+    state: { index: 0 }
+    announce: "Weiter: F"
+  - inputs: [{ kind: action, name: goTo, value: { index: 1 } }]
+    state: { index: 1 }
+    announce: "Weiter: B"

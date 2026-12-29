@@ -1,0 +1,16 @@
+X:1
+T:Alle meine Entchen
+C:Volksweise
+M:4/4
+L:1/4
+Q:1/4=88
+K:C
+%%score {R L}
+V:R clef=treble
+V:L clef=bass
+[V:R] !1!C !1!D !2!E !3!F | !4!G2 G2 | !5!A A A A | !4!G4 |
+[V:L] !5!C,4 | C,4 | !2!F,4 | !5!C,4 |
+[V:R] !5!A A A A | !4!G4 | !3!F F F F | !2!E2 E2 |
+[V:L] !2!F,4 | !5!C,4 | !1!G,4 | !5!C,4 |
+[V:R] !1!D D D D | !1!C4 |]
+[V:L] !1!G,4 | !5!C,4 |]

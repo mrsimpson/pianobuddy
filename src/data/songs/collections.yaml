@@ -1,0 +1,17 @@
+# The songs for playing freely, by collection. The files come from the collections of `mrsimpson/pianobuddy`.
+# Checked and imported by `node src/score-import/index.ts`.
+- id: children
+  title: { de: Kinderlieder, en: "Children's songs" }
+  songs:
+    - { file: alle-meine-entchen, title: Alle meine Entchen, composer: Volkslied }
+    - { file: alle-voegel-sind-schon-da, title: Alle Vögel sind schon da, composer: Volkslied }
+    - { file: bruder-jakob, title: Bruder Jakob, composer: Volkslied }
+    - { file: ein-vogel-wollte-hochzeit-machen, title: Ein Vogel wollte Hochzeit machen, composer: Volkslied }
+    - { file: ich-geh-mit-meiner-laterne, title: Ich geh mit meiner Laterne, composer: Volkslied }
+- id: christmas
+  title: { de: Weihnachtslieder, en: Christmas songs }
+  songs:
+    - { file: alle-jahre-wieder, title: Alle Jahre wieder, composer: Friedrich Silcher }
+    - { file: morgen-kommt-der-weihnachtsmann, title: Morgen kommt der Weihnachtsmann, composer: Volkslied }
+    - { file: oh-tannenbaum, title: O Tannenbaum, composer: Volkslied }
+    - { file: schneefloeckchen-weissroeckchen, title: "Schneeflöckchen, Weißröckchen", composer: Volkslied }

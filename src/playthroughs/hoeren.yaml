@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/interactive/playthrough.v1.schema.json
+# The first key is confirmed; at the second the app hears the wrong note.
+route: akustik-test
+seed: 1
+steps:
+  - inputs: [{ kind: action, name: start }]
+    state: { phase: playing, index: 0 }
+    announce: "Sei drei Sekunden still."
+  - inputs: [{ kind: action, name: silent }]
+    state: { index: 1 }
+    announce: "Drücke: mittleres C"
+  - inputs: [{ kind: action, name: heard, value: { ms: 210, strengths: [[60, 1]] } }]
+    state:
+      {
+        index: 2,
+        results:
+          [
+            {
+              moment: 1,
+              attack: true,
+              confirmed: true,
+              asked: 16,
+              wrong: 0,
+              octavesAsked: 2,
+              octavesWrong: 0,
+              ms: 210,
+            },
+          ],
+      }
+    announce: "Drücke: mittleres E"
+  - inputs: [{ kind: action, name: heard, value: { ms: 210, strengths: [[65, 1]] } }]
+    state: { index: 3 }
+    announce: "Drücke: mittleres G"

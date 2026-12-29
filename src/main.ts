@@ -1,12 +1,6 @@
-import { createApp } from 'vue'
-import './style.css'
-import './styles/theme.css'
-import './styles/print.css'
-import App from './App.vue'
-import router from './router'
-import { i18n } from './i18n'
+import "@lernapps/app-templates/interactive/style.css";
+import { startInteractive } from "@lernapps/app-templates/interactive";
+import * as core from "./core/index.ts";
+import App from "./ui/App.vue";
 
-const app = createApp(App)
-app.use(router)
-app.use(i18n)
-app.mount('#app')
+startInteractive(core, App);
