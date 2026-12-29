@@ -281,6 +281,8 @@ Ablauf und Kriterien: `docs/microphone-trial.md`, Trial 2.
 - [ ] WCAG 2.1 AA, 360 px, Tablet, Desktop; Texte nach Plattformregeln; `limits` ehrlich
 - [x] Umzug nach `mrsimpson/pianobuddy` vorbereitet, mit Zustimmung vom 2026-12-29; der Kern speichert weiter unter `piano`, damit kein Lernstand verloren geht
 - [ ] Pages in `pianobuddy` auf `gh-pages` stellen, eigene Domain klären (nur die Person, der das Repo gehört)
+- [x] Renovate: Einstellungen von `lernapps/tooling` statt der alten (Zustimmung vom 2026-12-29)
+- [ ] `mrsimpson/piano` archivieren, sobald die App unter der neuen Adresse läuft (Zustimmung vom 2026-12-29)
 - [ ] Eintrag im Katalog (erst nach ausdrücklicher Zustimmung)
 
 Etappen 3 bis 6 kamen auf Wunsch schon in M5 dazu.
